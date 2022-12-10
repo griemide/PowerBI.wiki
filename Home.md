@@ -5,7 +5,7 @@ Welcome to the PowerBI wiki!
 
 **10 stellige Nummer aus Dateinamenstring (Source.Name) extrahieren**  
 Beispiel: Weights_0000000148.CSV  
-```Batch ID = VALUE(MID(Weightsdata[Source.Name],FIND("_",Weightsdata[Source.Name])+1,10))```
+```Batch ID = VALUE(MID(Weights[Source.Name],FIND("_",Weights[Source.Name])+1,10))```
 oder allgemeiner:  
 **Nummer aus Dateinamenstring (Source.Name) zwischen '_' und '.' extrahieren**  
 ```Batch ID = VALUE(MID(W[Source.Name],FIND("_",W[Source.Name])+1,FIND(".",W[Source.Name])-FIND("_",W[Source.Name])))```
