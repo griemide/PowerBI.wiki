@@ -3,7 +3,7 @@ Welcome to the PowerBI wiki!
 
 ## Measure (examples)
 
-**Nummer aus Dateinamenstring (Source.Name) extrahieren **  
+**10 stellige Nummer aus Dateinamenstring (Source.Name) extrahieren **  
 ```Batch ID = VALUE(MID(Weightsdata[Source.Name],FIND("_",Weightsdata[Source.Name])+1,10))```
 
 **New Table**  
