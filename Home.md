@@ -4,9 +4,9 @@ Welcome to the PowerBI wiki!
 ## Measure (examples)
 
 **10 stellige Nummer aus Dateinamenstring (Source.Name) extrahieren**  
-Beispiel: Weights_0000000148.CSV 
+Beispiel: Weights_0000000148.CSV  
 ```Batch ID = VALUE(MID(Weightsdata[Source.Name],FIND("_",Weightsdata[Source.Name])+1,10))```
-oder allgemeiner:
+oder allgemeiner:  
 **Nummer aus Dateinamenstring (Source.Name) zwischen '_' und '.' extrahieren**  
 ```Batch ID = VALUE(MID(Weights[Source.Name],FIND("_",Weights[Source.Name])+1,FIND(".",Weights[Source.Name])-FIND("_",Weights[Source.Name])))```
 
