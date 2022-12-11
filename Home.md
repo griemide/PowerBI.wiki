@@ -8,7 +8,15 @@ Beispiel: Weights_0000000148.CSV
 ```Batch ID = VALUE(MID(Weights[Source.Name],FIND("_",Weights[Source.Name])+1,10))```
 oder allgemeiner:  
 **Nummer aus Dateinamenstring (Source.Name) zwischen '_' und '.' extrahieren**  
-```Batch ID = VALUE(MID(W[Source.Name],FIND("_",W[Source.Name])+1,FIND(".",W[Source.Name])-FIND("_",W[Source.Name])))```
+```Batch ID = VALUE(MID(W[Source.Name],FIND("_",W[Source.Name])+1,FIND(".",W[Source.Name])-FIND("_",W[Source.Name])))```  
+```
+Batch ID = 
+VAR NumStart = FIND("_",Weights[Source.Name])
+VAR NumEnd = FIND(".",Weights[Source.Name])
+VAR NumString = MID(Weights[Source.Name], NumStart + 1, NumEnd - NumStart)
+VAR Num = VALUE(NumString)
+RETURN Num
+```
 
 **New Table**  
 ```MeasureTable = Row("Author", "Michael Gries", "Contact","https://github.com/griemide/PowerBI")```  
