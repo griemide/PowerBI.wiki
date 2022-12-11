@@ -18,6 +18,8 @@ VAR NumString = MID(Weights[Source.Name], NumStart + 1, NumEnd - NumStart)
 VAR Num = VALUE(NumString)
 RETURN Num
 ```
+**Neue Tabelle aufgrund eines Filters**
+```Weights_HiHiLoLo = FILTER('Weights_', Weights_[Bad] = 1)```
 
 **New Table**  
 ```MeasureTable = Row("Author", "Michael Gries", "Contact","https://github.com/griemide/PowerBI")```  
