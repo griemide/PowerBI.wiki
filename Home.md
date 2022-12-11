@@ -20,7 +20,8 @@ RETURN Num
 ```
 **Neue Tabelle aufgrund eines Filters**  
 ```Weights_HiHiLoLo = FILTER('Weights_', Weights_[Bad] = 1)```  
-```Batch Einlauf = FILTER('Batch', 'Batch'[Einlauf] > 0 && 'Batch'[Gutauslauf] > 0)```
+```Batch Einlauf = FILTER('Batch', 'Batch'[Einlauf] > 0 && 'Batch'[Gutauslauf] > 0)```  
+```Batch Einlauf = FILTER('Batch', 'Batch'[Einlauf] > 0 && 'Batch'[Gutauslauf] > 0 && NOT(CONTAINSSTRING('Batch'[Kommentar],"")))```
 
 **New Table**  
 ```MeasureTable = Row("Author", "Michael Gries", "Contact","https://github.com/griemide/PowerBI")```  
