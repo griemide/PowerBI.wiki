@@ -22,7 +22,8 @@ oder allgemeiner:
 VAR A = 150  
 VAR B = 100  
   
-RETURN IF(A > B, B, A)```  
+RETURN IF(A > B, B, A)
+```  
 
 ## Private Power BI reports and datasets
 see [PowerBI-Berichte](https://github.com/griemide/PowerBI-Berichte)
