@@ -18,7 +18,7 @@ VAR NumString = MID(Weights[Source.Name], NumStart + 1, NumEnd - NumStart)
 VAR Num = VALUE(NumString)
 RETURN Num
 ```
-**Neue Tabelle aufgrund eines Filters**
+**Neue Tabelle aufgrund eines Filters**  
 ```Weights_HiHiLoLo = FILTER('Weights_', Weights_[Bad] = 1)```
 
 **New Table**  
