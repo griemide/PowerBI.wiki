@@ -17,5 +17,14 @@ oder allgemeiner:
 ```Breitengrad = LEFT(Address[Google Lat, Lon],SEARCH(",",Address[Google Lat, Lon],1)-1)```    
 ```Längengrad = RIGHT(Address[Google Lat, Lon],LEN(Address[Google Lat, Lon])-FIND(",",Address[Google Lat, Lon]))```    
 
+**DAX-Ausdruck für eine neue Spalte einer Tabelle**
+```  
+Spalte Vergleich =  
+VAR A = 150  
+VAR B = 100  
+  
+RETURN IF(A > B, B, A)  
+```  
+
 ## Private Power BI reports and datasets
 see [PowerBI-Berichte](https://github.com/griemide/PowerBI-Berichte)
