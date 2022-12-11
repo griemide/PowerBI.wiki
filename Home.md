@@ -18,7 +18,8 @@ oder allgemeiner:
 ```Längengrad = RIGHT(Address[Google Lat, Lon],LEN(Address[Google Lat, Lon])-FIND(",",Address[Google Lat, Lon]))```    
 
 **DAX-Ausdruck für eine neue Spalte einer Tabelle**
-```Spalte Vergleich =  
+```
+Spalte Vergleich =  
 VAR A = 150  
 VAR B = 100  
   
