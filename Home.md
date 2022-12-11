@@ -9,6 +9,7 @@ Beispiel: Weights_0000000148.CSV
 oder allgemeiner:  
 **Nummer aus Dateinamenstring (Source.Name) zwischen '_' und '.' extrahieren**  
 ```Batch ID = VALUE(MID(W[Source.Name],FIND("_",W[Source.Name])+1,FIND(".",W[Source.Name])-FIND("_",W[Source.Name])))```  
+**oder Darstellung mit DAX Variablen (lesbarer)**
 ```
 Batch ID = 
 VAR NumStart = FIND("_",Weights[Source.Name])
