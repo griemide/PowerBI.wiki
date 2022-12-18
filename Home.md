@@ -30,8 +30,8 @@ RETURN Num
 ```Breitengrad = LEFT(Address[Google Lat, Lon],SEARCH(",",Address[Google Lat, Lon],1)-1)```    
 ```Längengrad = RIGHT(Address[Google Lat, Lon],LEN(Address[Google Lat, Lon])-FIND(",",Address[Google Lat, Lon]))```        
 
-**Uhrzeit abtrennen **
-```feeds.time= RIGHT(feeds_af104.uwz[feeds.created_at],LEN(feeds_af104.uwz[feeds.created_at])-FIND("_",feeds_af104.uwz[feeds.created_at]))```      
+**Uhrzeit abtrennen **  
+```feeds.time = RIGHT('feeds_af104-uwz'[channel.created_at],LEN('feeds_af104-uwz'[channel.created_at])-FIND(" ",'feeds_af104-uwz'[channel.created_at]))```      
 
 **DAX-Ausdruck für eine neue Spalte einer Tabelle**
 ```
