@@ -31,7 +31,7 @@ RETURN Num
 ```Längengrad = RIGHT(Address[Google Lat, Lon],LEN(Address[Google Lat, Lon])-FIND(",",Address[Google Lat, Lon]))```        
 
 **Uhrzeit abtrennen **  
-```feeds.time = RIGHT('feeds_af104-uwz'[channel.created_at],LEN('feeds_af104-uwz'[channel.created_at])-FIND(" ",'feeds_af104-uwz'[channel.created_at]))```      
+```feeds.time = RIGHT('feeds_af104-uwz'[feeds.created_at],LEN('feeds_af104-uwz'[feeds.created_at])-FIND(" ",'feeds_af104-uwz'[feeds.created_at]))```      
 
 **DAX-Ausdruck für eine neue Spalte einer Tabelle**
 ```
